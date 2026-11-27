@@ -1,4 +1,4 @@
 # standard-pro
 learning git and github.
 <br>
-Author-CEO standard pro.
+Author-CEO standard-pro.
